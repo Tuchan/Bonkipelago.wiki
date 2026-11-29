@@ -1,8 +1,10 @@
 hi so i'm kinda running out of free time and I wanna push this, so wiki is not really done yet. sorry for that
 
-## If you have not installed mods before and you are a beginner, we highly advise you to install MelonLoader instead of BepInEx. 
-
-### You can't mix those mod loaders, you either use MelonLoader or BepInEx. If you need help as to which one to choose, ask in discord and we will help you.
+> [!NOTE]  
+> If you have not installed mods before and you are a beginner, we highly advise you to install MelonLoader instead of BepInEx.
+ 
+> [!WARNING]  
+> You can't mix those mod loaders, you either use MelonLoader or BepInEx. If you need help as to which one to choose, ask in discord and we will help you.
 
 ### MelonLoader:
 1. Download MelonLoader from https://github.com/LavaGang/MelonLoader AND NOT ANY OTHER WEBSITE. 
