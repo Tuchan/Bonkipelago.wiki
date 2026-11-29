@@ -13,8 +13,9 @@ hi so i'm kinda running out of free time and I wanna push this, so wiki is not r
 
 3. Open the installer and select Megabonk. Choose the newest version.
 4. Open Megabonk to let MelonLoader load fully (this might take a while, so just be patient, you only need to do it once)
-5. Navigate to `.../steamapps/common/Megabonk/Mods` and place the `Bonkipelago-MelonLoader-x.x.x.dll` there.
-6. Open Megabonk :D
+5. In the meantime download the latest `Bonkipelago-MelonLoader-x.x.x.dll` from https://github.com/Tuchan/Bonkipelago/releases/latest/
+6. Navigate to `.../steamapps/common/Megabonk/Mods` and place the `Bonkipelago-MelonLoader-x.x.x.dll` there.
+7. Open Megabonk :D
 
 ### BepInEx:
 
@@ -22,5 +23,6 @@ hi so i'm kinda running out of free time and I wanna push this, so wiki is not r
 
 1. Download and follow this: https://github.com/BepInEx/BepInEx/releases if you don't have BepInEx already installed. (if you used to have mods before from thunderstore, you don't need to do this anymore, just take note as to where the mod files go)
 2. Open Megabonk at least once, so that BepInEx can load fully (this might take a while, so just be patient, you only need to do it once)
-3. Navigate to `.../steamapps/common/Megabonk/BepInEx/plugins/Bonkipelago` (you will need to create a Bonkipelago folder) and put the `Bonkipelago-BepInEx-x.x.x.dll` there.
-4. Open Megabonk :D
+3. In the meantime download the latest `Bonkipelago-BepInEx-x.x.x.dll` from https://github.com/Tuchan/Bonkipelago/releases/latest/
+4. Navigate to `.../steamapps/common/Megabonk/BepInEx/plugins/Bonkipelago` (you will need to create a Bonkipelago folder) and put the `Bonkipelago-BepInEx-x.x.x.dll` there.
+5. Open Megabonk :D
