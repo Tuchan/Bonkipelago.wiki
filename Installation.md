@@ -7,7 +7,7 @@
 ## <img src="https://github.com/Tuchan/Bonkipelago/blob/main/assets/melonloader.svg" alt="" width="18" height="18" align="absmiddle"> MelonLoader:
 1. Go to https://github.com/LavaGang/MelonLoader and download the windows installer [(direct link to .exe)](https://github.com/LavaGang/MelonLoader.Installer/releases/latest/download/MelonLoader.Installer.exe). 
 <br>If you're on linux, follow this instead: [How to Bonk on Linux?](https://github.com/Tuchan/Bonkipelago/wiki/How-to-Bonk-on-Linux%3F)
-2. Open the installer and select Megabonk. Choose the newest version.
+2. Open the installer and select Megabonk. Choose the version 0.7.3. Newer versions seem to be broken right now. 
 4. Open Megabonk to let <img src="https://github.com/Tuchan/Bonkipelago/blob/main/assets/melonloader.svg" alt="" width="18" height="18" align="absmiddle"> MelonLoader load fully (this might take a while, so just be patient, you only need to do it once)
 5. In the meantime download the latest `Bonkipelago-MelonLoader-x.x.x.dll` from https://github.com/Tuchan/Bonkipelago/releases/latest/
 6. Navigate to `.../steamapps/common/Megabonk/Mods` and place the `Bonkipelago-MelonLoader-x.x.x.dll` there.
